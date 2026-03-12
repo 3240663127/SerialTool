@@ -1,0 +1,1 @@
+{"PortName":"COM1","BaudRate":9600,"DataBits":8,"Parity":"None","StopBits":1,"Handshake":"1","IsHexReceive":true,"IsHexSend":true,"ShowSend":true,"ShowTime":true,"ChangeLine":true,"Protocol":2}
